@@ -30,7 +30,7 @@ class Login extends BaseController
 
                 if ($resp->getStatusCode() === 200 && !empty($payload['token'])) {
                     session()->set('token', $payload['token']);
-                    return redirect()->to('/');
+                    return redirect()->to('/dashboard');
                 }
                 $error = $payload['message'] ?? 'Login gagal. Periksa email & password.';
             } catch (\Throwable $e) {
