@@ -123,9 +123,9 @@
 
                         <?= form_open('login') ?>
                             <div class="mb-3">
-                                <label class="form-label" for="email">Email</label>
-                                <input type="email" name="email" id="email" class="form-control"
-                                       value="<?= esc($email) ?>" placeholder="nama@untidar.ac.id"
+                                <label class="form-label" for="identifier">Email atau Username</label>
+                                <input type="text" name="identifier" id="identifier" class="form-control"
+                                       value="<?= esc($identifier) ?>" placeholder="nama@untidar.ac.id atau username"
                                        autocomplete="username" required autofocus>
                             </div>
                             <div class="mb-4">
